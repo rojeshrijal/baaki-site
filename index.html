@@ -4,51 +4,52 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Baaki website draft</title>
-<meta name="claude:search" content="Draft marketing website for Baaki, a web app that helps Nepali shops recover udharo (customer credit) with SMS-confirmed debts, polite Nepali reminders and eSewa or Khalti payments straight to the shop. Nepali first with an English toggle. Crimson and marigold landing page with a phone showing a reminder SMS in front of a shop shutter.">
+<meta name="claude:search" content="Draft marketing website for Baaki, a web app that helps Nepali shops recover udharo (customer credit) with SMS-confirmed debts, polite Nepali reminders and eSewa or Khalti payments straight to the shop. Nepali first with an English toggle. Blue and gold landing page with a phone showing a reminder SMS in front of a shop shutter.">
 <meta name="description" content="Baaki: उधारो पुष्टि, विनम्र नेपाली SMS सम्झना, र eSewa/Khalti बाट सिधै पसलमा भुक्तानी। Udharo recovery for Nepali shops.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&family=Mukta:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;
---bg:light-dark(#fff,#160b0d);--ink:light-dark(#1b1416,#f6ecec);--soft:light-dark(#5b4a4d,#c9b6b8);
---red:light-dark(#b3122e,#7d0c20);--red2:light-dark(#8e0d24,#5a0817);--gold:#ffb400;--paper:light-dark(#fff6e6,#24161a);--line:light-dark(#ecdcdc,#3a2529)}
+--bg:light-dark(#fff,#0b1124);--ink:light-dark(#18213A,#eef1fa);--soft:light-dark(#5D6782,#aab3cc);
+--red:light-dark(#2440A8,#1d3388);--red2:light-dark(#18213A,#0F1630);--gold:#F2A516;--paper:light-dark(#F3F5F8,#141c33);--line:light-dark(#DDE2EC,#2a3450)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:72px;scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Mukta,"Noto Sans Devanagari",system-ui,sans-serif;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Manrope,Mukta,"Noto Sans Devanagari",system-ui,sans-serif;overflow-x:clip}
 a{color:inherit}
 h1,h2,h3{line-height:1.08;margin:0 0 .4em;font-weight:800}
 h1{font-size:clamp(36px,5.2vw,56px)}h2{font-size:clamp(30px,3.6vw,44px)}h3{font-size:21px;line-height:1.25}
 p{margin:0 0 1em;max-width:62ch}
 .band{padding-block:clamp(40px,6vw,88px);padding-inline:max(5vw,16px)}
 .wrap{max-width:1240px;margin:0 auto}
+body[data-l=ne]{font-family:Mukta,Manrope,system-ui,sans-serif;font-size:18px}
 [data-l=en] [lang=ne],[data-l=ne] [lang=en]{display:none}
-.strip{background:var(--gold);color:#1b1416;text-align:center;font-weight:600;padding:6px 16px;font-size:15px}
+.strip{background:var(--gold);color:#18213A;text-align:center;font-weight:600;padding:6px 16px;font-size:15px}
 header{position:sticky;top:0;z-index:5;background:var(--red);color:#fff;padding:10px max(5vw,16px)}
 header .wrap{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
-.logo{font-weight:800;font-size:26px;text-decoration:none;display:flex;align-items:center;gap:8px}
-.logo b{display:grid;place-items:center;width:34px;height:34px;border-radius:9px;background:var(--gold);color:var(--red2);font-size:20px}
+.logo{font:800 30px/1 Manrope,sans-serif;letter-spacing:-1.2px;text-decoration:none;display:flex;align-items:center;gap:8px}
+.logo svg{color:#fff}
 nav{display:flex;gap:18px;margin-left:auto;flex-wrap:wrap;align-items:center}
 nav a{text-decoration:none;opacity:.92}nav a:hover{opacity:1;text-decoration:underline}
 button,.btn{font:inherit;font-weight:600;border:0;border-radius:10px;min-height:44px;padding:8px 18px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
-.btn{background:var(--gold);color:#1b1416}.ghost{background:transparent;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+.btn{background:var(--gold);color:#18213A}.ghost{background:transparent;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
 #lang{background:rgba(255,255,255,.14);color:#fff}
 :focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 .hero{background:var(--red);color:#fff;padding-top:clamp(28px,4vw,56px);padding-bottom:0;overflow:hidden}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:end}
 .hero .copy{padding-bottom:clamp(40px,6vw,88px)}
-.hero p{font-size:19px;color:#ffe9ec}
+.hero p{font-size:19px;color:#DCE3FA}
 .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
 .scene{position:relative;align-self:stretch;min-height:440px}
 .scene svg{position:absolute;inset:auto 0 0 0;width:100%;height:100%}
-.phone{position:absolute;left:50%;bottom:-24px;transform:translateX(-46%);width:min(290px,78%);background:#14090b;border-radius:34px;padding:12px;box-shadow:0 30px 60px rgba(0,0,0,.35)}
-.screen{background:#f3eee9;border-radius:24px;padding:16px 12px 40px;color:#1b1416;font-size:14.5px;line-height:1.45}
+.phone{position:absolute;left:50%;bottom:-24px;transform:translateX(-46%);width:min(290px,78%);background:#0E1A4D;border-radius:34px;padding:12px;box-shadow:0 30px 60px rgba(0,0,0,.35)}
+.screen{background:#f3eee9;border-radius:24px;padding:16px 12px 40px;color:#18213A;font-size:14.5px;line-height:1.45}
 .from{font-size:13px;color:#6d5d60;text-align:center;margin-bottom:10px;font-weight:600}
 .sms{background:#fff;border-radius:16px 16px 16px 4px;padding:10px 12px;margin-bottom:10px;box-shadow:0 1px 0 #e2d8d2}
 .pay{display:flex;gap:8px;margin-top:8px}.pay span{flex:1;text-align:center;border-radius:8px;padding:6px;font-weight:700;color:#fff;font-size:13px}
 .es{background:#60bb46}.kh{background:#5c2d91}
-.tag{font-size:13px;color:#ffd7dd;margin-top:10px}
+.tag{font-size:13px;color:#B9C6F2;margin-top:10px}
 .steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:28px;counter-reset:s}
 .step{border-top:4px solid var(--red);padding-top:16px}
 .step i{font-style:normal;display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--red);color:#fff;font-weight:800;font-size:20px;margin-bottom:12px}
@@ -63,7 +64,7 @@ button,.btn{font:inherit;font-weight:600;border:0;border-radius:10px;min-height:
 .calc input{width:100%;font:inherit;font-size:18px;padding:10px 12px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink);min-height:48px}
 .bar{display:flex;height:40px;border-radius:10px;overflow:hidden;margin:18px 0 10px}
 .bar div{display:flex;align-items:center;padding-inline:10px;font-weight:700;white-space:nowrap;font-size:15px}
-.bar .shop{background:var(--red);color:#fff;flex:1}.bar .fee{background:var(--gold);color:#1b1416;flex:none}
+.bar .shop{background:var(--red);color:#fff;flex:1}.bar .fee{background:var(--gold);color:#18213A;flex:none}
 .row{display:flex;justify-content:space-between;gap:12px;border-top:1px solid var(--line);padding:8px 0}
 .row b{white-space:nowrap}
 ul.ticks{list-style:none;padding:0;margin:0}
@@ -75,10 +76,10 @@ ul.ticks li::before{content:"";position:absolute;left:4px;top:17px;width:14px;he
 .join{background:var(--red2);color:#fff}
 .join form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;background:rgba(255,255,255,.08);padding:22px;border-radius:16px}
 .join label{display:block;font-weight:600;margin-bottom:4px;font-size:15px}
-.join input,.join select{width:100%;font:inherit;font-size:16px;padding:10px 12px;border-radius:10px;border:0;min-height:46px;background:#fff;color:#1b1416}
+.join input,.join select{width:100%;font:inherit;font-size:16px;padding:10px 12px;border-radius:10px;border:0;min-height:46px;background:#fff;color:#18213A}
 .join .full{grid-column:1/-1}
-#msg{min-height:1.6em;color:#ffe9ec}
-footer{background:#14090b;color:#d9c9cb;padding:28px max(5vw,16px);font-size:15px}
+#msg{min-height:1.6em;color:#DCE3FA}
+footer{background:#0F1630;color:#9AA6C6;padding:28px max(5vw,16px);font-size:15px}
 footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
 @media(max-width:860px){.hero .wrap,.two{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.scene{min-height:420px}nav a{display:none}}
 @media(max-width:520px){.steps,.join form{grid-template-columns:minmax(0,1fr)}}
@@ -86,9 +87,10 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
 </style>
 </head>
 <body data-l="ne">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="mk" viewBox="0 0 100 100"><rect x="17" y="6" width="15" height="86" rx="7.5" fill="currentColor"/><path d="M82.14 50.15 A25.5 25.5 0 1 1 63.8 34.76" fill="none" stroke="currentColor" stroke-width="15" stroke-linecap="round"/><circle cx="82.93" cy="30.59" r="7.5" fill="#F2A516"/></symbol></defs></svg>
 <div class="strip"><span lang="ne">काठमाडौंका २० पसलसँग पाइलट मार्च २०२७ बाट सुरु हुँदैछ</span><span lang="en">Pilot with 20 Kathmandu shops starts March 2027</span></div>
 <header><div class="wrap">
-  <a class="logo" href="#top"><b>बा</b>Baaki</a>
+  <a class="logo" href="#top" aria-label="Baaki home"><svg width="36" height="36" aria-hidden="true"><use href="#mk"/></svg>baaki</a>
   <nav>
     <a href="#how"><span lang="ne">कसरी चल्छ</span><span lang="en">How it works</span></a>
     <a href="#price"><span lang="ne">शुल्क</span><span lang="en">Pricing</span></a>
@@ -109,23 +111,23 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
   </div>
   <div class="scene" aria-hidden="true">
     <svg viewBox="0 0 560 460" preserveAspectRatio="xMidYMax slice">
-      <defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c81d3a"/><stop offset="1" stop-color="#a50f29"/></linearGradient></defs>
+      <defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f4fc0"/><stop offset="1" stop-color="#2440A8"/></linearGradient></defs>
       <rect width="560" height="460" fill="url(#sky)"/>
-      <path d="M0 210 L70 140 L120 175 L190 90 L250 150 L300 115 L370 170 L430 105 L500 160 L560 130 L560 260 L0 260Z" fill="#d84a61" opacity=".55"/>
+      <path d="M0 210 L70 140 L120 175 L190 90 L250 150 L300 115 L370 170 L430 105 L500 160 L560 130 L560 260 L0 260Z" fill="#5470d0" opacity=".6"/>
       <path d="M190 90 L215 113 L200 112 L190 102 L178 112 L168 110Z M430 105 L452 125 L440 124 L430 115 L420 124 L410 122Z" fill="#fff" opacity=".8"/>
-      <rect x="30" y="170" width="500" height="290" fill="#8e0d24"/>
-      <rect x="30" y="170" width="500" height="12" fill="#6e0a1c"/>
-      <rect x="60" y="196" width="440" height="58" rx="6" fill="#ffb400"/>
-      <text x="280" y="234" text-anchor="middle" font-family="Mukta,sans-serif" font-weight="800" font-size="28" fill="#5a0817">गणेश हार्डवेयर</text>
+      <rect x="30" y="170" width="500" height="290" fill="#18213A"/>
+      <rect x="30" y="170" width="500" height="12" fill="#0F1630"/>
+      <rect x="60" y="196" width="440" height="58" rx="6" fill="#F2A516"/>
+      <text x="280" y="234" text-anchor="middle" font-family="Mukta,sans-serif" font-weight="800" font-size="28" fill="#18213A">गणेश हार्डवेयर</text>
       <rect x="60" y="270" width="440" height="190" fill="#c9bdb6"/>
       <g fill="#b0a39c"><rect x="60" y="278" width="440" height="4"/><rect x="60" y="294" width="440" height="4"/><rect x="60" y="310" width="440" height="4"/><rect x="60" y="326" width="440" height="4"/><rect x="60" y="342" width="440" height="4"/><rect x="60" y="358" width="440" height="4"/><rect x="60" y="374" width="440" height="4"/><rect x="60" y="390" width="440" height="4"/><rect x="60" y="406" width="440" height="4"/><rect x="60" y="422" width="440" height="4"/><rect x="60" y="438" width="440" height="4"/></g>
       <rect x="60" y="270" width="18" height="190" fill="#9a8c85"/>
-      <g><rect x="78" y="380" width="70" height="80" fill="#5a6470"/><ellipse cx="113" cy="380" rx="35" ry="8" fill="#7b8794"/><rect x="88" y="395" width="50" height="14" fill="#ffb400"/></g>
+      <g><rect x="78" y="380" width="70" height="80" fill="#5a6470"/><ellipse cx="113" cy="380" rx="35" ry="8" fill="#7b8794"/><rect x="88" y="395" width="50" height="14" fill="#F2A516"/></g>
       <g><rect x="410" y="350" width="62" height="110" fill="#e9e1d8"/><rect x="410" y="350" width="62" height="10" fill="#d4c8bc"/><rect x="418" y="380" width="46" height="30" fill="#3d7cc9"/></g>
     </svg>
     <div class="phone">
       <div class="screen">
-        <div class="from">BAAKI</div>
+        <div class="from"><svg width="18" height="18" style="color:#2440A8;vertical-align:-3px" aria-hidden="true"><use href="#mk"/></svg> BAAKI</div>
         <div class="sms"><span lang="ne">नमस्ते रमेश जी। गणेश हार्डवेयरमा तपाईंको रु ४,५०० बाँकी छ, तिर्ने दिन आज हो। सजिलो भए यहीँबाट तिर्न सक्नुहुन्छ। धन्यवाद!</span><span lang="en">Namaste Ramesh ji. Rs 4,500 is due today at Ganesh Hardware. If it suits you, you can pay right here. Thank you!</span>
           <div class="pay"><span class="es">eSewa</span><span class="kh">Khalti</span></div></div>
         <div class="sms"><span lang="ne">रु २,००० प्राप्त भयो। बाँकी रु २,५००।</span><span lang="en">Rs 2,000 received. Rs 2,500 left.</span></div>
@@ -195,7 +197,7 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
 </div></section>
 
 <footer><div class="wrap">
-  <span>© 2026 Baaki · baakitech.com</span>
+  <span>© 2026 baaki · baakitech.com · काठमाडौंमा बनेको</span>
   <span><span lang="ne">सम्पर्क</span><span lang="en">Contact</span>: <a href="mailto:hello@baakitech.com">hello@baakitech.com</a></span>
 </div></footer>
 
