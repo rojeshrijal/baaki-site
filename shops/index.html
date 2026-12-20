@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ne">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shops in Kathmandu valley · baaki</title>
+<meta name="description" content="काठमाडौं उपत्यकाका हार्डवेयर, किराना र ग्रोसरी पसलहरूको सूची। A directory of hardware, kirana and grocery shops in Kathmandu valley.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&family=Mukta:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#fff,#0b1124);--ink:light-dark(#18213A,#eef1fa);--soft:light-dark(#5D6782,#aab3cc);
+--red:light-dark(#2440A8,#1d3388);--red2:light-dark(#18213A,#0F1630);--gold:#F2A516;--paper:light-dark(#F3F5F8,#141c33);--line:light-dark(#DDE2EC,#2a3450)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Manrope,Mukta,"Noto Sans Devanagari",system-ui,sans-serif;overflow-x:clip}
+body[data-l=ne]{font-family:Mukta,Manrope,system-ui,sans-serif;font-size:18px}
+[data-l=en] [lang=ne],[data-l=ne] [lang=en]{display:none}
+a{color:inherit}
+h1,h2{line-height:1.08;margin:0 0 .4em;font-weight:800}
+h1{font-size:clamp(32px,4.6vw,50px)}
+p{margin:0 0 1em;max-width:62ch}
+.band{padding-block:clamp(32px,5vw,64px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+header{position:sticky;top:0;z-index:5;background:var(--red);color:#fff;padding:10px max(5vw,16px)}
+header .wrap{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.logo{font:800 30px/1 Manrope,sans-serif;letter-spacing:-1.2px;text-decoration:none;display:flex;align-items:center;gap:8px}
+nav{display:flex;gap:18px;margin-left:auto;flex-wrap:wrap;align-items:center}
+nav a{text-decoration:none;opacity:.92}nav a:hover{opacity:1;text-decoration:underline}
+button,.btn{font:inherit;font-weight:600;border:0;border-radius:10px;min-height:44px;padding:8px 18px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
+.btn{background:var(--gold);color:#18213A}
+#lang{background:rgba(255,255,255,.14);color:#fff}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.top{background:var(--red);color:#fff}
+.top p{color:#DCE3FA;font-size:19px}
+.tools{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr);gap:12px;margin-bottom:12px}
+.tools label{display:block;font-weight:600;font-size:15px;margin-bottom:4px}
+.tools input,.tools select{width:100%;font:inherit;font-size:16px;padding:10px 12px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink);min-height:48px}
+.count{color:var(--soft);font-size:15px;margin:8px 0 16px}
+.list{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px;list-style:none;padding:0;margin:0}
+.list li{background:var(--paper);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:4px}
+.list b{font-weight:700;line-height:1.3;overflow-wrap:anywhere}
+.meta{display:flex;gap:8px;flex-wrap:wrap;align-items:center;font-size:14px;color:var(--soft)}
+.pill{font-size:12.5px;font-weight:700;border-radius:999px;padding:2px 10px;background:var(--red);color:#fff}
+.pill.k{background:var(--gold);color:#18213A}.pill.g{background:#2f7d4f}
+.more{margin-top:20px}
+.note{background:var(--paper);border-radius:16px;padding:20px 22px;margin-top:32px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px}
+.note h2{font-size:22px}
+.note p{font-size:16px;color:var(--soft)}
+footer{background:#0F1630;color:#9AA6C6;padding:28px max(5vw,16px);font-size:15px}
+footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
+@media(max-width:760px){.tools,.note{grid-template-columns:minmax(0,1fr)}nav a:not(.btn){display:none}}
+</style>
+</head>
+<body data-l="ne">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="mk" viewBox="0 0 100 100"><rect x="17" y="6" width="15" height="86" rx="7.5" fill="currentColor"/><path d="M82.14 50.15 A25.5 25.5 0 1 1 63.8 34.76" fill="none" stroke="currentColor" stroke-width="15" stroke-linecap="round"/><circle cx="82.93" cy="30.59" r="7.5" fill="#F2A516"/></symbol></defs></svg>
+<header><div class="wrap">
+  <a class="logo" href="/" aria-label="Baaki home"><svg width="36" height="36" aria-hidden="true"><use href="#mk"/></svg>baaki</a>
+  <nav>
+    <a href="/#how"><span lang="ne">कसरी चल्छ</span><span lang="en">How it works</span></a>
+    <a href="/#price"><span lang="ne">शुल्क</span><span lang="en">Pricing</span></a>
+    <button id="lang" type="button">English</button>
+    <a class="btn" href="/#join"><span lang="ne">सुरु गर्नुहोस्</span><span lang="en">Get started</span></a>
+  </nav>
+</div></header>
+
+<section class="band top"><div class="wrap">
+  <h1><span lang="ne">काठमाडौं उपत्यकाका पसलहरू</span><span lang="en">Shops in Kathmandu valley</span></h1>
+  <p><span lang="ne">काठमाडौं, ललितपुर र भक्तपुरका हार्डवेयर, निर्माण सामग्री, किराना र ग्रोसरी पसलहरू। नाम वा ठाउँले खोज्नुहोस्।</span><span lang="en">Hardware, building-material, kirana and grocery shops across Kathmandu, Lalitpur and Bhaktapur. Search by name or area.</span></p>
+</div></section>
+
+<main class="band"><div class="wrap">
+  <div class="tools">
+    <div><label for="q"><span lang="ne">खोज्नुहोस्</span><span lang="en">Search</span></label><input id="q" type="search" autocomplete="off" placeholder="Hardware, Kalanki…"></div>
+    <div><label for="t"><span lang="ne">पसलको किसिम</span><span lang="en">Shop type</span></label>
+      <select id="t"><option value="">All / सबै</option><option value="h">Hardware & building material / हार्डवेयर</option><option value="k">Kirana & general store / किराना</option><option value="g">Grocery / ग्रोसरी</option></select></div>
+    <div><label for="a"><span lang="ne">ठाउँ</span><span lang="en">Area</span></label><select id="a"><option value="">All / सबै</option></select></div>
+  </div>
+  <p class="count" id="count" role="status"></p>
+  <ul class="list" id="list"></ul>
+  <div class="more"><button class="btn" id="more" type="button" hidden><span lang="ne">थप देखाउनुहोस्</span><span lang="en">Show more</span></button></div>
+
+  <div class="note">
+    <div>
+      <h2><span lang="ne">तपाईंको पसल यहाँ छ?</span><span lang="en">Is your shop listed?</span></h2>
+      <p><span lang="ne">Baaki ले तपाईंको उधारो SMS मा पुष्टि गराउँछ र eSewa वा Khalti बाट पैसा सिधै तपाईंको खातामा ल्याउँछ।</span><span lang="en">Baaki gets your credit sales confirmed over SMS and brings payment straight to your own eSewa or Khalti account.</span></p>
+      <a class="btn" href="/#join"><span lang="ne">निःशुल्क सुरु गर्नुहोस्</span><span lang="en">Start free</span></a>
+    </div>
+    <div>
+      <h2><span lang="ne">यो सूचीबारे</span><span lang="en">About this list</span></h2>
+      <p><span lang="ne">यो सूची सार्वजनिक व्यापार सूचीहरूबाट बनाइएको हो (Overture Maps Foundation, CDLA-Permissive-2.0)। यहाँ हुनुको अर्थ पसल Baaki प्रयोगकर्ता हो भन्ने होइन। नाम हटाउन वा सच्याउन</span><span lang="en">Built from public business listings (Overture Maps Foundation, CDLA-Permissive-2.0). Being listed does not mean a shop uses Baaki. To remove or correct a listing, email</span> <a href="mailto:hello@baakitech.com?subject=Remove%20or%20correct%20my%20shop%20listing">hello@baakitech.com</a><span lang="ne"> मा इमेल गर्नुहोस्।</span><span lang="en">.</span></p>
+    </div>
+  </div>
+</div></main>
+
+<footer><div class="wrap">
+  <span>© 2026 baaki · baakitech.com · काठमाडौंमा बनेको</span>
+  <span><span lang="ne">सम्पर्क</span><span lang="en">Contact</span>: <a href="mailto:hello@baakitech.com">hello@baakitech.com</a></span>
+</div></footer>
+
+<script>
+{
+const KEY='baaki-lang', btn=document.getElementById('lang'), b=document.body;
+const setL=l=>{b.dataset.l=l;document.documentElement.lang=l;btn.textContent=l==='ne'?'English':'नेपाली';try{localStorage.setItem(KEY,l)}catch(e){};render()};
+const TYPES={h:['हार्डवेयर','Hardware'],k:['किराना','Kirana'],g:['ग्रोसरी','Grocery']};
+const q=document.getElementById('q'),t=document.getElementById('t'),a=document.getElementById('a'),list=document.getElementById('list'),count=document.getElementById('count'),more=document.getElementById('more');
+let data=[],shown=60;
+function render(){
+  if(!data.length)return;
+  const ne=b.dataset.l==='ne', s=q.value.trim().toLowerCase();
+  const rows=data.filter(r=>(!t.value||r[1]===t.value)&&(!a.value||r[2]===a.value)&&(!s||(r[0]+' '+r[2]).toLowerCase().includes(s)));
+  list.replaceChildren(...rows.slice(0,shown).map(r=>{
+    const li=document.createElement('li'),n=document.createElement('b'),m=document.createElement('span'),p=document.createElement('span'),ar=document.createElement('span');
+    n.textContent=r[0];p.className='pill '+r[1];p.textContent=TYPES[r[1]][ne?0:1];ar.textContent=r[2];m.className='meta';m.append(p,ar);li.append(n,m);return li}));
+  count.textContent=ne?`${rows.length.toLocaleString('en-IN')} पसल`:`${rows.length.toLocaleString('en-IN')} shops`;
+  more.hidden=rows.length<=shown;
+}
+let saved=null;try{saved=localStorage.getItem(KEY)}catch(e){}
+setL(saved==='en'?'en':'ne');
+btn.addEventListener('click',()=>setL(b.dataset.l==='ne'?'en':'ne'));
+[q,t,a].forEach(el=>el.addEventListener('input',()=>{shown=60;render()}));
+more.addEventListener('click',()=>{shown+=60;render()});
+fetch('shops.json').then(r=>r.json()).then(d=>{
+  data=d;
+  const c={};d.forEach(r=>c[r[2]]=(c[r[2]]||0)+1);
+  Object.keys(c).sort((x,y)=>x.localeCompare(y)).forEach(k=>{const o=document.createElement('option');o.value=k;o.textContent=`${k} (${c[k]})`;a.append(o)});
+  render();
+}).catch(()=>{count.textContent='Could not load the list. Please refresh.'});
+}
+</script>
+</body>
+</html>
