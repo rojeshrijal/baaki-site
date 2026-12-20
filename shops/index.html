@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Shops in Kathmandu valley · baaki</title>
-<meta name="description" content="काठमाडौं उपत्यकाका हार्डवेयर, किराना र ग्रोसरी पसलहरूको सूची। A directory of hardware, kirana and grocery shops in Kathmandu valley.">
+<meta name="description" content="काठमाडौं उपत्यकाका हार्डवेयर, किराना, ग्रोसरी पसल, रेस्टुरेन्ट, क्याफे र चिया पसलहरूको सूची। A directory of hardware, kirana and grocery shops, restaurants, cafes and tea shops in Kathmandu valley.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&family=Mukta:wght@400;600;800&display=swap" rel="stylesheet">
@@ -42,7 +42,7 @@ button,.btn{font:inherit;font-weight:600;border:0;border-radius:10px;min-height:
 .list b{font-weight:700;line-height:1.3;overflow-wrap:anywhere}
 .meta{display:flex;gap:8px;flex-wrap:wrap;align-items:center;font-size:14px;color:var(--soft)}
 .pill{font-size:12.5px;font-weight:700;border-radius:999px;padding:2px 10px;background:var(--red);color:#fff}
-.pill.k{background:var(--gold);color:#18213A}.pill.g{background:#2f7d4f}
+.pill.k{background:var(--gold);color:#18213A}.pill.g{background:#2f7d4f}.pill.r{background:#b4442c}.pill.c{background:#6b4a2f}.pill.t{background:#8a6d00}
 .more{margin-top:20px}
 .note{background:var(--paper);border-radius:16px;padding:20px 22px;margin-top:32px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px}
 .note h2{font-size:22px}
@@ -66,14 +66,14 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
 
 <section class="band top"><div class="wrap">
   <h1><span lang="ne">काठमाडौं उपत्यकाका पसलहरू</span><span lang="en">Shops in Kathmandu valley</span></h1>
-  <p><span lang="ne">काठमाडौं, ललितपुर र भक्तपुरका हार्डवेयर, निर्माण सामग्री, किराना र ग्रोसरी पसलहरू। नाम वा ठाउँले खोज्नुहोस्।</span><span lang="en">Hardware, building-material, kirana and grocery shops across Kathmandu, Lalitpur and Bhaktapur. Search by name or area.</span></p>
+  <p><span lang="ne">काठमाडौं, ललितपुर र भक्तपुरका हार्डवेयर, निर्माण सामग्री, किराना, ग्रोसरी पसल, रेस्टुरेन्ट, क्याफे र चिया पसलहरू। नाम वा ठाउँले खोज्नुहोस्।</span><span lang="en">Hardware, building-material, kirana and grocery shops, restaurants, cafes and tea shops across Kathmandu, Lalitpur and Bhaktapur. Search by name or area.</span></p>
 </div></section>
 
 <main class="band"><div class="wrap">
   <div class="tools">
     <div><label for="q"><span lang="ne">खोज्नुहोस्</span><span lang="en">Search</span></label><input id="q" type="search" autocomplete="off" placeholder="Hardware, Kalanki…"></div>
     <div><label for="t"><span lang="ne">पसलको किसिम</span><span lang="en">Shop type</span></label>
-      <select id="t"><option value="">All / सबै</option><option value="h">Hardware & building material / हार्डवेयर</option><option value="k">Kirana & general store / किराना</option><option value="g">Grocery / ग्रोसरी</option></select></div>
+      <select id="t"><option value="">All / सबै</option><option value="h">Hardware & building material / हार्डवेयर</option><option value="k">Kirana & general store / किराना</option><option value="g">Grocery / ग्रोसरी</option><option value="r">Restaurant / रेस्टुरेन्ट</option><option value="c">Coffee shop & cafe / क्याफे</option><option value="t">Tea shop / चिया पसल</option></select></div>
     <div><label for="a"><span lang="ne">ठाउँ</span><span lang="en">Area</span></label><select id="a"><option value="">All / सबै</option></select></div>
   </div>
   <p class="count" id="count" role="status"></p>
@@ -102,7 +102,7 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
 {
 const KEY='baaki-lang', btn=document.getElementById('lang'), b=document.body;
 const setL=l=>{b.dataset.l=l;document.documentElement.lang=l;btn.textContent=l==='ne'?'English':'नेपाली';try{localStorage.setItem(KEY,l)}catch(e){};render()};
-const TYPES={h:['हार्डवेयर','Hardware'],k:['किराना','Kirana'],g:['ग्रोसरी','Grocery']};
+const TYPES={h:['हार्डवेयर','Hardware'],k:['किराना','Kirana'],g:['ग्रोसरी','Grocery'],r:['रेस्टुरेन्ट','Restaurant'],c:['क्याफे','Cafe'],t:['चिया पसल','Tea shop']};
 const q=document.getElementById('q'),t=document.getElementById('t'),a=document.getElementById('a'),list=document.getElementById('list'),count=document.getElementById('count'),more=document.getElementById('more');
 let data=[],shown=60;
 function render(){
