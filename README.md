@@ -21,4 +21,4 @@ One static file: `index.html` (Nepali first, English toggle). No build step.
 ## Before it goes public
 - Create the inbox `hello@baakitech.com` (or tell Claude the real address). The pilot form opens the visitor's email app addressed to it; there's no database yet, deliberately (no customer data before the week 8 security check).
 - Shop "Ganesh Hardware" and customer "Ramesh" on the phone mock-up are samples.
-- Rs 500 free pilot credit and "20 shops, March 2027" are from the plan; remove if they change.
+- Public copy presents Baaki as launched (Rojesh, 20 Dec): no pilot/test wording. Rs 500 free credit offer is shown to all new shops.
